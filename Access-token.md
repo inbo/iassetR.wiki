@@ -1,0 +1,1 @@
+You need an access token for every request to the API. You can request one with `get_access_token()`, they are valid for 24h according to iAsset support.
